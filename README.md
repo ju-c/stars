@@ -211,7 +211,6 @@
 - [nucliweb/image-element](https://github.com/nucliweb/image-element) - Repository to curated best practices for web images 🏞
 - [dipjul/Grokking-the-Coding-Interview-Patterns-for-Coding-Questions](https://github.com/dipjul/Grokking-the-Coding-Interview-Patterns-for-Coding-Questions) - Grokking the Coding Interview: Patterns for Coding Questions Alternative
 - [rajasegar/awesome-htmx](https://github.com/rajasegar/awesome-htmx) - Awesome things about htmx
-- [dabeaz/python-distilled](https://github.com/dabeaz/python-distilled) - Resources for Python Distilled (Book)
 - [PaulleDemon/AWS-deployment](https://github.com/PaulleDemon/AWS-deployment) - Instructions to deploy django, django channels to AWS
 - [nioperas06/awesome-django-rest-framework](https://github.com/nioperas06/awesome-django-rest-framework) - 💻😍Tools, processes and resources you need to create an awesome API with Django REST Framework
 - [github/gitignore](https://github.com/github/gitignore) - A collection of useful .gitignore templates
